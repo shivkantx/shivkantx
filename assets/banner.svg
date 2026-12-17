@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Shiv Kant, Full Stack Developer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#060B18"/><stop offset=".55" stop-color="#0A1628"/><stop offset="1" stop-color="#101A33"/>
+</linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#A7F3EA"/><stop offset="1" stop-color="#2DD4BF"/>
+</linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#818CF8"/>
+</linearGradient>
+<radialGradient id="glow1"><stop offset="0" stop-color="#2DD4BF" stop-opacity=".38"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2"><stop offset="0" stop-color="#6366F1" stop-opacity=".34"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+<path d="M42 0H0V42" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/>
+</pattern>
+<clipPath id="round"><rect width="1200" height="460" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+<rect width="1200" height="460" fill="url(#bg)"/>
+<rect width="1200" height="460" fill="url(#grid)"/>
+<circle cx="1050" cy="30" r="340" fill="url(#glow1)"/>
+<circle cx="90" cy="460" r="320" fill="url(#glow2)"/>
+<circle cx="650" cy="70" r="3" fill="#2DD4BF" opacity=".8"/><circle cx="610" cy="390" r="2.5" fill="#818CF8" opacity=".8"/>
+<circle cx="1120" cy="390" r="3" fill="#2DD4BF" opacity=".7"/><circle cx="70" cy="80" r="2.5" fill="#FFFFFF" opacity=".55"/>
+
+<!-- left -->
+<g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+<rect x="58" y="52" width="398" height="36" rx="18" fill="#2DD4BF" fill-opacity=".12" stroke="#2DD4BF" stroke-opacity=".45"/>
+<circle cx="82" cy="70" r="6" fill="#34D399"/>
+<text x="98" y="76" font-size="15" font-weight="700" letter-spacing="1.6" fill="#99F6E4">OPEN TO FULL STACK / REACT ROLES</text>
+
+<text x="58" y="138" font-size="25" font-weight="600" fill="#94A3B8">Hi, I&#8217;m</text>
+<text x="54" y="212" font-size="82" font-weight="900" letter-spacing="-1" fill="url(#name)">SHIV KANT</text>
+<rect x="60" y="232" width="118" height="6" rx="3" fill="url(#accent)"/>
+<text x="58" y="282" font-size="30" font-weight="800" fill="#F1F5F9">Full Stack Developer</text>
+<text x="58" y="318" font-size="21" font-weight="600" fill="#7DD3CE">Next.js &#183; React.js &#183; Node.js &#183; MongoDB</text>
+<text x="58" y="356" font-size="18" fill="#CBD5E1">Building production-ready web apps with auth, APIs,</text>
+<text x="58" y="382" font-size="18" fill="#CBD5E1">databases &amp; cloud media.</text>
+
+<g font-size="15" font-weight="700">
+<rect x="58" y="404" width="150" height="34" rx="17" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".16"/>
+<text x="133" y="426" text-anchor="middle" fill="#E2E8F0">MCA &#183; 8.8 CGPA</text>
+<rect x="220" y="404" width="150" height="34" rx="17" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".16"/>
+<text x="295" y="426" text-anchor="middle" fill="#E2E8F0">GlobalLogic</text>
+<rect x="382" y="404" width="150" height="34" rx="17" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".16"/>
+<text x="457" y="426" text-anchor="middle" fill="#E2E8F0">Noida, India</text>
+</g>
+</g>
+
+<!-- code card -->
+<g>
+<rect x="700" y="52" width="442" height="356" rx="22" fill="#0B1220" fill-opacity=".88" stroke="#2DD4BF" stroke-opacity=".35"/>
+<rect x="700" y="52" width="442" height="48" rx="22" fill="#FFFFFF" fill-opacity=".05"/>
+<circle cx="732" cy="76" r="7" fill="#F87171"/><circle cx="758" cy="76" r="7" fill="#FBBF24"/><circle cx="784" cy="76" r="7" fill="#34D399"/>
+<text x="812" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#94A3B8">developer.ts</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17.5">
+<text x="732" y="148"><tspan fill="#C084FC">const</tspan><tspan fill="#E2E8F0"> developer = {</tspan></text>
+<text x="762" y="182"><tspan fill="#7DD3CE">name:</tspan><tspan fill="#FDE68A"> &#8220;Shiv Kant&#8221;</tspan><tspan fill="#E2E8F0">,</tspan></text>
+<text x="762" y="214"><tspan fill="#7DD3CE">stack:</tspan><tspan fill="#E2E8F0"> [</tspan><tspan fill="#FDE68A">&#8220;Next.js&#8221;</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#FDE68A">&#8220;React&#8221;</tspan><tspan fill="#E2E8F0">,</tspan></text>
+<text x="852" y="246"><tspan fill="#FDE68A">&#8220;Node.js&#8221;</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#FDE68A">&#8220;MongoDB&#8221;</tspan><tspan fill="#E2E8F0">],</tspan></text>
+<text x="762" y="278"><tspan fill="#7DD3CE">focus:</tspan><tspan fill="#FDE68A"> &#8220;ship real products&#8221;</tspan><tspan fill="#E2E8F0">,</tspan></text>
+<text x="762" y="310"><tspan fill="#7DD3CE">hireable:</tspan><tspan fill="#34D399"> true</tspan></text>
+<text x="732" y="342" fill="#E2E8F0">};</text>
+</g>
+<line x1="732" y1="360" x2="1110" y2="360" stroke="#FFFFFF" stroke-opacity=".1"/>
+<g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" text-anchor="middle">
+<text x="792" y="384" font-size="19" font-weight="900" fill="#FFFFFF">18</text>
+<text x="792" y="402" font-size="11" letter-spacing="1" fill="#94A3B8">PUBLIC REPOS</text>
+<text x="921" y="384" font-size="19" font-weight="900" fill="#FFFFFF">5</text>
+<text x="921" y="402" font-size="11" letter-spacing="1" fill="#94A3B8">LIVE DEPLOYS</text>
+<text x="1050" y="384" font-size="19" font-weight="900" fill="#FFFFFF">Java</text>
+<text x="1050" y="402" font-size="11" letter-spacing="1" fill="#94A3B8">DSA PRACTICE</text>
+</g>
+</g>
+<rect width="1200" height="460" rx="28" fill="none" stroke="#FFFFFF" stroke-opacity=".12"/>
+</g>
+</svg>

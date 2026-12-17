@@ -1,15 +1,8 @@
 <div align="center">
 
-# Shiv Kant
+<img src="assets/banner.svg" width="100%" alt="Shiv Kant — Full Stack Developer, Next.js, React.js, Node.js, MongoDB. Associate Analyst at GlobalLogic, MCA, Noida, India. Open to Full Stack and React roles."/>
 
-### Full Stack Developer · Next.js · React.js · JavaScript
-
-**Associate Analyst at GlobalLogic · MCA · Noida, India**
-
-I build and deploy full-stack web applications with authentication, CRUD workflows,
-cloud media handling, and responsive interfaces — and I practice DSA in Core Java.
-
-<br/>
+<br/><br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2DD4BF?style=for-the-badge&logo=vercel&logoColor=black)](https://myportfolio-mu-self-66.vercel.app/)
 [![Resume](https://img.shields.io/badge/Resume-View-0B1220?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1HO-MYGPurAKVENu4j6nHqXwwkz-XRhNW)
@@ -98,6 +91,8 @@ data operations, which brings a disciplined, detail-focused approach to my code.
 
 ## 🚀 Featured Projects
 
+[![Cloudinary Media App](assets/project-cloudinary.svg)](https://cloudinary-ssh.vercel.app/)
+
 ### ☁️ Cloudinary Media App
 *Next.js · Cloudinary · Clerk Authentication · Tailwind CSS · Vercel*
 
@@ -109,6 +104,8 @@ An AI-powered media SaaS to manage, optimize, and deliver media efficiently, wit
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-2DD4BF?style=flat-square&logo=vercel&logoColor=black)](https://cloudinary-ssh.vercel.app/)
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shivkantx/Cloudinary-SSH)
+
+[![StackFlow](assets/project-stackflow.svg)](https://stackoverflow-appwrite-three.vercel.app/)
 
 ### 💬 StackFlow — Stack Overflow Clone
 *Next.js · Appwrite · Tailwind CSS · Vercel*
@@ -122,6 +119,8 @@ A question-and-answer platform where users ask questions and post answers.
 [![Live Demo](https://img.shields.io/badge/Live_Demo-2DD4BF?style=flat-square&logo=vercel&logoColor=black)](https://stackoverflow-appwrite-three.vercel.app/)
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shivkantx/stackoverflow-appwrite)
 
+[![Notes App](assets/project-notes.svg)](https://fullstack-notes-app-blue.vercel.app/)
+
 ### 📝 Notes App
 *Next.js · MongoDB · Mongoose · Tailwind CSS · Vercel*
 
@@ -134,6 +133,8 @@ A full-stack notes application with complete CRUD operations.
 [![Live Demo](https://img.shields.io/badge/Live_Demo-2DD4BF?style=flat-square&logo=vercel&logoColor=black)](https://fullstack-notes-app-blue.vercel.app/)
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shivkantx/fullstack-notes-app)
 
+[![Personal Portfolio](assets/project-portfolio.svg)](https://myportfolio-mu-self-66.vercel.app/)
+
 ### 🎨 Personal Portfolio Website
 *React.js · JavaScript · Tailwind CSS · Vercel*
 
@@ -142,12 +143,16 @@ A responsive, component-based developer portfolio showcasing my projects, skills
 [![Live Demo](https://img.shields.io/badge/Live_Demo-2DD4BF?style=flat-square&logo=vercel&logoColor=black)](https://myportfolio-mu-self-66.vercel.app/)
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shivkantx/myportfolio)
 
+[![Next.js Better Auth](assets/project-auth.svg)](https://github.com/shivkantx/nextjs-better-auth)
+
 ### 🔐 Next.js Better Auth
 *Next.js · Better Auth · Prisma · PostgreSQL*
 
 A modern authentication system featuring Google and GitHub OAuth, protected routes, sessions, and GitHub profile integration.
 
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shivkantx/nextjs-better-auth)
+
+[![VideoTube Backend](assets/project-videotube.svg)](https://github.com/shivkantx/VideoTube)
 
 ### 📺 VideoTube — YouTube Clone Backend
 *Node.js · Express · MongoDB · Mongoose · JWT · Cloudinary · Socket.io*
@@ -236,6 +241,10 @@ across arrays, strings, linked lists, trees, graphs, and dynamic programming.
 </div>
 
 ---
+
+<img src="assets/footer.svg" width="100%" alt="Let's build something together — open to Junior Full Stack, Next.js and React Developer opportunities"/>
+
+<br/>
 
 ## 🤝 Let's Build Something Together
 
